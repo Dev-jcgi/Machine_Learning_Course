@@ -109,4 +109,60 @@ Universidad del Sur (ISU) | Sistemas Inteligentes
 
 ---
 
+## 📚 Recursos Disponibles
+
+### 🔗 Documentación Oficial
+
+<table>
+<tr>
+<td width="50%">
+
+**Python & Machine Learning**
+- [Scikit-learn Documentation](https://scikit-learn.org/stable/user_guide.html) - Guía completa de algoritmos ML
+- [Real Python ML Tutorials](https://realpython.com/tutorials/machine-learning/) - Tutoriales prácticos de Python ML
+- [Python Machine Learning Book](https://github.com/rasbt/python-machine-learning-book-3rd-edition) - Repositorio con código de ejemplo
+
+</td>
+<td width="50%">
+
+**MATLAB & Machine Learning**
+- [MATLAB Machine Learning](https://la.mathworks.com/discovery/machine-learning.html) - Introducción a ML con MATLAB
+- [Machine Learning in MATLAB](https://www.mathworks.com/help/stats/machine-learning-in-matlab.html) - Documentación oficial
+- [MATLAB ML Onramp](https://matlabacademy.mathworks.com/details/machine-learning-onramp/machinelearning) - Curso gratuito de 2 horas
+
+</td>
+</tr>
+</table>
+
+### 📖 Algoritmos Específicos
+
+- **Support Vector Machines (SVM)**: [MATLAB SVM Discovery](https://la.mathworks.com/discovery/support-vector-machine.html)
+- **XGBoost (Gradient Boosting)**:
+  - [XGBoost Documentation](https://xgboost.readthedocs.io/en/stable/tutorials/model.html) - Tutoriales oficiales
+  - [XGBoost Implementation Guide](https://www.geeksforgeeks.org/machine-learning/implementation-of-xgboost-extreme-gradient-boosting/) - Implementación práctica
+- **Modelos de Clasificación**: [Clasificación ML en Español](https://www.immersia.eu/recursos/blog/modelos-de-clasificacion-en-machine-learning) - Guía completa
+
+### 🎓 Cursos y Tutoriales
+
+- [Kaggle Learn](https://www.kaggle.com/learn) - Cursos interactivos gratuitos
+- [Google ML Crash Course](https://developers.google.com/machine-learning/crash-course) - Curso introductorio de Google
+- [fast.ai Practical Deep Learning](https://www.fast.ai/) - Deep Learning práctico
+- [Stanford CS229 ML](https://cs229.stanford.edu/) - Curso de Stanford (materiales públicos)
+
+### 📊 Datasets y Práctica
+
+- [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/index.php) - Repositorio de datasets
+- [Kaggle Datasets](https://www.kaggle.com/datasets) - Miles de datasets para práctica
+- [OpenML](https://www.openml.org/) - Plataforma colaborativa de ML
+
+### 🛠️ Herramientas y Librerías
+
+- [TensorFlow](https://www.tensorflow.org/) - Framework de Deep Learning
+- [PyTorch](https://pytorch.org/) - Framework de Deep Learning alternativo
+- [Pandas](https://pandas.pydata.org/) - Manipulación de datos
+- [Matplotlib](https://matplotlib.org/) - Visualización de datos
+- [Seaborn](https://seaborn.pydata.org/) - Visualización estadística
+
+---
+
 **Hecho con ❤️ para fines educativos** | © 2026
